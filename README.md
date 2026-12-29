@@ -7,15 +7,15 @@ Python examples for storing and querying structured data with MongoDB.
 - Implemented Python-based storage and querying of structured records using MongoDB.
 - Included admission data and notebook-based database operations.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 Admission data → Python client → MongoDB → query results
 ```
 
-## Advantages and trade-offs
+## Usage considerations
 
-Flexible document storage supports changing record structures. Use a disposable database for local exercises.
+Use a separate local database for the notebook and Python example.
 
 ## Repository structure
 
