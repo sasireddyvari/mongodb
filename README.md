@@ -1,20 +1,35 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# MongoDB with Python
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+Python examples for storing and querying structured data with MongoDB.
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+**Status:** Learning reference.
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+## Problem and approach
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+A document database is useful for flexible records and practicing CRUD operations.
+
+## Architecture / workflow
+
+```text
+Admission data → Python client → MongoDB → query results
+```
+
+## Advantages and trade-offs
+
+A document database is useful for flexible records and practicing CRUD operations. Inspect notebook outputs and use a disposable database. No automated suite or benchmark was identified.
+
+## Repository structure
+
+`mongo.py` — Python example; `working with mongo DB.ipynb` — notebook; `Admission_Prediction.csv` — sample data.
+
+## Installation and usage
+
+Install MongoDB or configure an accessible instance, then install PyMongo. Review the connection settings in `mongo.py` before running it.
+
+## Testing and benchmarks
+
+Inspect notebook outputs and use a disposable database. No automated suite or benchmark was identified.
+
+## License
+
+No explicit license file was identified in the repository root. Public visibility does not establish permission to reuse the code.
