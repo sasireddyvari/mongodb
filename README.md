@@ -2,11 +2,10 @@
 
 Python examples for storing and querying structured data with MongoDB.
 
-**Status:** Learning reference.
+## Implemented capabilities
 
-## Problem and approach
-
-A document database is useful for flexible records and practicing CRUD operations.
+- Implemented Python-based storage and querying of structured records using MongoDB.
+- Included admission data and notebook-based database operations.
 
 ## Architecture / workflow
 
@@ -16,7 +15,7 @@ Admission data → Python client → MongoDB → query results
 
 ## Advantages and trade-offs
 
-A document database is useful for flexible records and practicing CRUD operations. Inspect notebook outputs and use a disposable database.
+Flexible document storage supports changing record structures. Use a disposable database for local exercises.
 
 ## Repository structure
 
